@@ -140,10 +140,30 @@ const html = `<!DOCTYPE html>
 </body>
 </html>`;
 
-http.createServer((req, res) => {
+
+// Despliegue directo desde PC
+// http.createServer((req, res) => {
+//   res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
+//   res.end(html);
+// }).listen(8001, () => {
+//   console.log('Servidor en http://localhost:8001');
+// });
+// End Despliegue directo desde PC
+
+
+
+// Despliegue desde Vercel válido también para local.
+const server = http.createServer((req, res) => {
   res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
   res.end(html);
-}).listen(8001, () => {
-  console.log('Servidor en http://localhost:8001');
 });
 
+// 1. Solo arrancamos el servidor localmente (para que sigas usando node name1.js)
+if (process.env.NODE_ENV !== 'production') {
+  server.listen(8001, () => {
+    console.log('Servidor en http://localhost:8001');
+  });
+}
+
+// 2. Exportamos el servidor para que Vercel lo use en la nube
+module.exports = server;
