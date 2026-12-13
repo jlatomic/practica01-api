@@ -5,7 +5,7 @@ const html = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sopa de letras — Laura Martín Luján</title>
+<title>Sopa de letras — José Luis Sirera</title>
 <style>
   * { box-sizing: border-box; }
   body {
@@ -63,7 +63,7 @@ const html = `<!DOCTYPE html>
 <body>
   <div id="grid"></div>
   <script>
-    const NAME = "Laura Martín Luján";
+    const NAME = "Estamos rama develop";
     const COLS = 18;
     const ROWS = 5;
     const NAME_ROW = Math.floor(ROWS / 2);
