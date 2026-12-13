@@ -1,4 +1,4 @@
-# ¿Qué es un proxy inverso?
+﻿# ¿Qué es un proxy inverso?
 
 ## 1. Definición
 Un **proxy inverso** (*reverse proxy*) es un servidor que se coloca
@@ -101,3 +101,5 @@ Algunos programas que pueden desempeñar la función de proxy inverso son:
 
 ## 8. Idea clave
 Un proxy inverso es la **puerta de entrada situada delante de los servidores**. Recibe las peticiones de los clientes, las dirige al servicio interno adecuado y devuelve las respuestas. Además de simplificar el acceso, puede aportar balanceo de carga, terminación HTTPS, caché y una capa adicional de protección.
+
+
