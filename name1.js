@@ -63,8 +63,8 @@ const html = `<!DOCTYPE html>
 <body>
   <div id="grid"></div>
   <script>
-    const NAME = "Estamos rama develop";
-    const COLS = 20;
+    const NAME = "José Luis Sirera";
+    const COLS = 18;
     const ROWS = 5;
     const NAME_ROW = Math.floor(ROWS / 2);
     const startCol = Math.floor((COLS - NAME.length) / 2);
